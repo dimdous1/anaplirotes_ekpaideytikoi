@@ -1,0 +1,202 @@
+/* 1. Ρυθμίσεις για όλη τη σελίδα */
+body {
+    /* Χρήση γραμματοσειράς Helvetica Neue / Helvetica */
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    
+    /* Ένα ζεστό χρώμα χαρτιού (warm paper/newsprint cream) - κλασικό δημοσιογραφικό πρότυπο */
+    background-color: #faf6f0;
+    
+    /* Καθαρό χρώμα κειμένου */
+    color: #2c3e50;
+    
+    /* Μηδενισμός προεπιλεγμένων περιθωρίων */
+    margin: 0;
+    padding: 0;
+    
+    /* Ύψος γραμμής για άνετο διάβασμα */
+    line-height: 1.8;
+}
+
+/* 3. Πλαίσιο άρθρου (κεντραρισμένο στην οθόνη) */
+.article-wrapper {
+    max-width: 680px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+/* 4. Κεντρικός Τίτλος (h1) */
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #1a252f;
+    margin-top: 0;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+/* 5. Υπότιτλος Άρθρου */
+.subtitle {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #5a738e;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+/* 6. Στοιχεία Συγγραφέα & Ημερομηνίας */
+.meta-info {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #eef2f5;
+    border-bottom: 1px solid #eef2f5;
+    padding: 15px 0;
+    margin-bottom: 40px;
+}
+
+.author {
+    font-size: 15px;
+    color: #2c3e50;
+    font-weight: 600;
+    margin: 0;
+}
+
+.date {
+    font-size: 14px;
+    color: #95a5a6;
+    margin-left: auto;
+}
+
+/* 7. Lead Paragraph (η εισαγωγική παράγραφος) */
+.lead {
+    font-size: 19px;
+    color: #1b2631;
+    line-height: 1.7;
+    font-weight: 500;
+    text-align: justify;
+}
+
+/* 8. Παράγραφοι */
+p {
+    font-size: 17px;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    text-align: justify;
+}
+
+/* 9. Ενδιάμεσοι Τίτλοι (h2) */
+h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 45px;
+    margin-bottom: 20px;
+    color: #1a252f;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Διακοσμητική υπογράμμιση κάτω από το h2 */
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background-color: #3498db;
+    border-radius: 2px;
+}
+
+/* 10. Μορφοποίηση Εικόνων */
+.image-container {
+    margin: 45px 0;
+    text-align: center;
+}
+
+.article-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    /* Απαλή σκιά για να ξεχωρίζει η εικόνα */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    /* Ομαλή μετάβαση κατά το hover */
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+}
+
+/* Εφέ μεγέθυνσης στο hover */
+.article-image:hover {
+    transform: scale(1.015);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.image-caption {
+    display: block;
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+/* 11. Λίστες / Ερωτήματα (Pullquote style) */
+.pullquote-list {
+    /* Αριστερή έγχρωμη γραμμή που δίνει έμφαση */
+    border-left: 4px solid #3498db;
+    padding: 15px 0 15px 25px;
+    margin: 35px 0;
+    list-style: none;
+    /* Απαλό γκρι-μπλε φόντο */
+    background-color: #f7f9fa;
+    border-radius: 0 8px 8px 0;
+}
+
+.pullquote-list li {
+    font-size: 18px;
+    font-style: italic;
+    color: #34495e;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.pullquote-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* Highlights for important phrases (bold + underline) */
+.highlight {
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #1a252f;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+}
+
+.useful-info {
+    margin-top: 40px;
+    padding: 20px 24px;
+    border: 1px solid #dfe7ee;
+    border-left: 4px solid #3498db;
+    background-color: #f8fbfd;
+    border-radius: 8px;
+}
+
+.useful-info h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #1a252f;
+}
+
+.useful-info ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.useful-info li {
+    margin-bottom: 8px;
+    color: #2c3e50;
+}
+
+.useful-info a {
+    color: #1f5fbf;
+    text-decoration: underline;
+}
